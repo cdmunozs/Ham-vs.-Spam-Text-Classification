@@ -146,8 +146,9 @@ pip install pandas numpy matplotlib seaborn scikit-learn ipykernel
 ### Run the notebook
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/cdmunozs/Ham-vs.-Spam-Text-Classification.git
 cd "Ham vs. Spam"
+jupyter notebook
 ```
 
 Open `Ham_vs_Spam.ipynb`, select a Python kernel with the libraries installed, and run the cells in order. Make sure `spam.csv` is inside the `data/` folder first.
