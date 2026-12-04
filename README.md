@@ -118,22 +118,6 @@ The 23 spam messages missed by the first Logistic Regression showed four pattern
 
 ---
 
-## Limitations and Future Work
-
-**Limitations**
-
-- The test set has only 161 spam messages, so one message changes recall by about 0.6 percentage points, and the false positive rate (1 in 1,129) is very uncertain. All results come from a single train/test split.
-- The dataset is old (it includes messages about Euro 2004), so current spam tactics may differ, and a real deployment would need retraining on recent data.
-- The best configuration was selected among many options with cross-validation. The test result matched it, but a new dataset would be the real check.
-
-**Future work**
-
-- Combine word features and character n-grams in one model (`FeatureUnion`) and test whether they complement each other.
-- Choose the threshold using explicit costs for false positives and false negatives.
-- Add an ROC curve and test other models (for example, Random Forest or Naive Bayes).
-
----
-
 ## Repository Structure
 
 ```text
@@ -177,6 +161,22 @@ Open `Ham_vs_Spam.ipynb`, select a Python kernel with the libraries installed, a
 - **Matplotlib and Seaborn:** visualization.
 - **Scikit-learn:** vectorization, models, pipelines, cross-validation and evaluation.
 - **Jupyter Notebook:** analysis and documentation.
+
+---
+
+## Limitations and Future Work
+
+**Limitations**
+
+- The test set has only 161 spam messages, so one message changes recall by about 0.6 percentage points, and the false positive rate (1 in 1,129) is very uncertain. All results come from a single train/test split.
+- The dataset is old (it includes messages about Euro 2004), so current spam tactics may differ, and a real deployment would need retraining on recent data.
+- The best configuration was selected among many options with cross-validation. The test result matched it, but a new dataset would be the real check.
+
+**Future work**
+
+- Combine word features and character n-grams in one model (`FeatureUnion`) and test whether they complement each other.
+- Choose the threshold using explicit costs for false positives and false negatives.
+- Add an ROC curve and test other models (for example, Random Forest or Naive Bayes).
 
 ---
 
