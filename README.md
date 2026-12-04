@@ -118,6 +118,25 @@ The 23 spam messages missed by the first Logistic Regression showed four pattern
 
 ---
 
+## Visualizations in the Notebook
+
+**Charts**
+
+- Class balance: bar chart of ham vs. spam counts.
+- Message length by class: histograms (density) showing that spam is longer and clusters near the 160-character SMS limit.
+- Confusion matrices for the baseline, Logistic Regression, Decision Tree, KNN and the final tuned model.
+- Model comparison: grouped bar chart of precision, recall and F1 on the test set.
+
+**Tables and rankings**
+
+- Most common words in ham vs. spam, and the words with the strongest weights in Logistic Regression.
+- Decision Tree feature importances.
+- Cross-validated comparison of text features, and the `GridSearchCV` results.
+- Threshold table (precision, recall, false positives and false negatives for each threshold).
+- Side-by-side comparison of all models, including false positive and miss rates.
+
+---
+
 ## Repository Structure
 
 ```text
